@@ -1,0 +1,134 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+background:#050816;
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+overflow:hidden;
+
+font-family:Arial;
+
+}
+
+.hero{
+    position:relative;
+    text-align:center;
+    z-index:10;
+}
+
+.hero h1{
+
+font-size:80px;
+
+font-weight:900;
+
+background:linear-gradient(90deg,#ffffff,#6aa9ff,#0066ff);
+
+-webkit-background-clip:text;
+
+color:transparent;
+
+}
+
+.hero p{
+
+margin-top:15px;
+
+font-size:28px;
+
+color:#b8d7ff;
+
+letter-spacing:3px;
+
+}
+
+.hero h1{
+
+transition:.4s;
+
+cursor:pointer;
+
+}
+
+.hero h1:hover{
+
+transform:scale(1.08);
+
+text-shadow:
+
+0 0 20px #2196f3,
+
+0 0 40px #2196f3,
+
+0 0 80px #2196f3;
+
+}
+
+/* ===== ESTRELAS ===== */
+
+#stars{
+    position:fixed;
+    inset:0;
+    overflow:hidden;
+    z-index:1;
+}
+
+.star{
+    position:absolute;
+    background:white;
+    border-radius:50%;
+    animation:twinkle 3s infinite alternate;
+    box-shadow:
+        0 0 6px white,
+        0 0 12px #7db7ff,
+        0 0 20px #3b82f6;
+}
+
+@keyframes twinkle{
+
+    0%{
+        opacity:.2;
+        transform:scale(.7);
+    }
+
+    100%{
+        opacity:1;
+        transform:scale(1.4);
+    }
+
+}
+
+/* O texto fica acima das estrelas */
+
+.hero{
+    position:relative;
+    z-index:5;
+}
+
+#particles{
+
+    position:fixed;
+
+    inset:0;
+
+    width:100%;
+
+    height:100%;
+
+    z-index:2;
+
+    pointer-events:none;
+
+}
